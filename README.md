@@ -1,2 +1,3 @@
-# web-app-with-a-deliberately-long-repository-name-for-layout-checks
-Git Desk test fixtures [gitdesk-fixture]
+# web-app
+
+Fixture project of Git Desk's real-service tests. Nothing here is real. [gitdesk-fixture]
